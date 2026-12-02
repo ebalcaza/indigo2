@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Logo provisorio de Indigo: reemplazar por el logo real (public/logo.svg o una URL en tienda.json). -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#2e0a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <rect x="226" y="120" width="60" height="272" rx="14" fill="#f5f3ff"/>
+  <rect x="160" y="120" width="192" height="52" rx="14" fill="#f5f3ff"/>
+  <rect x="160" y="340" width="192" height="52" rx="14" fill="#f5f3ff"/>
+</svg>

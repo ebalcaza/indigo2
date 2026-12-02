@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * ============================================================================
+ * TEMAS (modos de color)
+ * Cada tema define la misma lista de variables (canales RGB separados por
+ * espacio, para que Tailwind aplique opacidad: bg-primary/20).
+ * Para agregar un tema: copiar un bloque [data-theme="..."], ajustar colores y
+ * registrarlo en src/themes/themes.ts.
+ * Todos son de la familia violeta/índigo, la identidad de Indigo.
+ * ============================================================================
+ */
+
+/* Índigo (por defecto): violeta profundo con acento fucsia. */
+:root,
+[data-theme='indigo'] {
+  color-scheme: dark;
+  --c-bg-from: 10 4 28;
+  --c-bg-via: 34 10 82;
+  --c-bg-to: 18 6 46;
+  --c-surface: 38 18 84;
+  --c-surface-alt: 26 12 60;
+  --c-text: 246 242 255;
+  --c-muted: 186 170 224;
+  --c-primary: 167 119 250;
+  --c-primary-contrast: 24 8 56;
+  --c-accent: 217 120 245;
+  --c-border: 92 56 164;
+  --c-danger: 248 113 113;
+  --c-success: 134 239 172;
+}
+
+/* Medianoche: casi negro con violeta (el fondo negro del Indigo original). */
+[data-theme='medianoche'] {
+  color-scheme: dark;
+  --c-bg-from: 0 0 0;
+  --c-bg-via: 14 8 28;
+  --c-bg-to: 28 12 60;
+  --c-surface: 22 16 38;
+  --c-surface-alt: 12 8 24;
+  --c-text: 244 240 255;
+  --c-muted: 160 148 190;
+  --c-primary: 139 92 246;
+  --c-primary-contrast: 255 255 255;
+  --c-accent: 192 132 252;
+  --c-border: 56 40 96;
+  --c-danger: 248 113 113;
+  --c-success: 134 239 172;
+}
+
+/* Claro: lavanda. */
+[data-theme='claro'] {
+  color-scheme: light;
+  --c-bg-from: 250 245 255;
+  --c-bg-via: 237 233 254;
+  --c-bg-to: 224 231 255;
+  --c-surface: 255 255 255;
+  --c-surface-alt: 245 243 255;
+  --c-text: 46 16 101;
+  --c-muted: 109 90 150;
+  --c-primary: 109 40 217;
+  --c-primary-contrast: 255 255 255;
+  --c-accent: 192 38 211;
+  --c-border: 221 214 254;
+  --c-danger: 220 38 38;
+  --c-success: 22 163 74;
+}
+
+/* Fondo degradé para dar profundidad. */
+body {
+  min-height: 100vh;
+  color: rgb(var(--c-text));
+  background-color: rgb(var(--c-bg-via));
+  background-image: linear-gradient(135deg, rgb(var(--c-bg-from)), rgb(var(--c-bg-via)) 50%, rgb(var(--c-bg-to)));
+  background-attachment: fixed;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Componentes reutilizables: un único lugar para el estilo de botones, etc. */
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line/60 shadow-soft;
+    background-image: linear-gradient(160deg, rgb(var(--c-surface)), rgb(var(--c-surface-alt)));
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition
+      disabled:cursor-not-allowed disabled:opacity-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/60;
+  }
+  .btn-primary {
+    @apply btn text-primary-contrast shadow-soft hover:brightness-110;
+    background-image: linear-gradient(135deg, rgb(var(--c-primary)), rgb(var(--c-accent)));
+  }
+  .btn-ghost {
+    @apply btn border border-line bg-surface/40 hover:bg-surface/80;
+  }
+  .btn-danger {
+    @apply btn bg-danger text-white hover:brightness-110;
+  }
+  .btn-icon {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-xl transition hover:bg-surface/70
+      focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/60;
+  }
+  .input {
+    @apply w-full rounded-xl border border-line bg-surface/80 px-3 py-2 text-sm text-content placeholder:text-muted
+      focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30;
+  }
+  .label {
+    @apply mb-1 block text-sm font-medium;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold;
+  }
+  .page-title {
+    @apply mb-4 text-2xl font-bold sm:text-3xl;
+  }
+}

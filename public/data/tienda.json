@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "config": {
+    "nombreTienda": "Indigo",
+    "whatsappNumero": "5491137942530",
+    "instagramUrl": "https://www.instagram.com/ok.indigo",
+    "logoUrl": "logo.svg",
+    "bannerUrl": "https://res.cloudinary.com/drlgl8o00/image/upload/v1783951528/bannerprincipal-600.webp",
+    "bienvenida": "Productos 100% personalizados. Elegí el tuyo y coordiná el pedido por WhatsApp."
+  },
+  "categorias": [
+    { "id": 1, "nombre": "Bazar", "parentId": null },
+    { "id": 2, "nombre": "Tazas", "parentId": 1 },
+    { "id": 3, "nombre": "Útiles", "parentId": null },
+    { "id": 4, "nombre": "Tarjetas", "parentId": 3 },
+    { "id": 5, "nombre": "Llaveros", "parentId": 3 },
+    { "id": 6, "nombre": "Útiles escolares", "parentId": 3 },
+    { "id": 7, "nombre": "Ropa", "parentId": null },
+    { "id": 8, "nombre": "Remeras", "parentId": 7 }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "titulo": "Tazas de cerámica premium",
+      "descripcion": "Calidad premium. Ideal para regalos, empresas y souvenirs.",
+      "precio": 8500,
+      "disponible": true,
+      "categoriaId": 2,
+      "imagenes": [
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781069208/copy_of_tazasvarios22_tmbbra.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781494808/tazasVarios3_bgkgi9.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781494811/tazaVarios3_rnrcsf.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781494813/IMG_20260523_175452_768_c1ss5c.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781494831/tazaCumplea%C3%B1os22_dmav7k.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495102/tazaSe%C3%B1o1_slh7zd.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495104/tazasVarios1_ghivhv.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495199/tazaFutbol1_fqq3uw.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495202/tazaFutbol4_dex08l.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495205/tazaFutbol3_e85sux.webp"
+      ],
+      "fecha": "2026-06-26"
+    },
+    {
+      "id": 2,
+      "titulo": "Tarjetas de presentación 9x5 cm",
+      "descripcion": "12 unidades: $3000\n60 unidades: $12000",
+      "precio": 0,
+      "disponible": true,
+      "categoriaId": 4,
+      "imagenes": [
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1780604043/personal3.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1784268025/1111_bhhait.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1783573100/22222_dtkaz9.jpg"
+      ],
+      "fecha": "2026-06-25"
+    },
+    {
+      "id": 3,
+      "titulo": "Set de jardín personalizado",
+      "descripcion": "Incluye: taza, mantel individual, servilleta y toalla.",
+      "precio": 20000,
+      "disponible": true,
+      "categoriaId": 6,
+      "imagenes": [
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495538/setJardin8_yxasqi.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495541/setJardin7_q9nxwq.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495543/setJardin6_qofqbg.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495711/setJardin3_fhm0l6.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495560/setJardin1_c0myiu.webp"
+      ],
+      "fecha": "2026-06-24"
+    },
+    {
+      "id": 4,
+      "titulo": "Remeras estampadas",
+      "descripcion": "Personalizadas con el diseño que elijas.",
+      "precio": 22000,
+      "disponible": true,
+      "categoriaId": 8,
+      "imagenes": [
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495890/remeraMafalda1_ioa75d.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495893/remeraMafalda2_pm9oes.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781495888/remeraMafalda3_l4hj9m.webp"
+      ],
+      "fecha": "2026-06-23"
+    },
+    {
+      "id": 5,
+      "titulo": "Llaveros de polímero",
+      "descripcion": "Personalizados. Ideales para souvenirs, cumpleaños y eventos.\nPack x30 unidades.",
+      "precio": 25000,
+      "disponible": true,
+      "categoriaId": 5,
+      "imagenes": [
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937287/llaverosVarios2_gsipa4.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937278/llaverosVarios1_tgjeb1.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937281/llaverosGatos1_fchiot.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937283/llaverosPerro1_fsxmoo.jpg",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937285/llaverosAmor1_o9ke6m.webp"
+      ],
+      "fecha": "2026-06-22"
+    },
+    {
+      "id": 6,
+      "titulo": "Portadas de asignaturas",
+      "descripcion": "Portadas para tus asignaturas con tu modelo favorito. Hacé tu pedido 100% personalizado.\nx6 unidades.",
+      "precio": 8000,
+      "disponible": true,
+      "categoriaId": 6,
+      "imagenes": [
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937610/portadaEscuelaWalkinDead2_pdferr.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937605/portadaKiti2_rj01eu.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937608/portadaNi%C3%B1os1_ryepvx.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781938045/portadaEscuelaWalkinDead1_sivdab.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937612/portadaEscuelaKiti1_g7y8v4.webp",
+        "https://res.cloudinary.com/drlgl8o00/image/upload/v1781937614/portadaEscuelaKuromi_mkq720.webp"
+      ],
+      "fecha": "2026-06-21"
+    }
+  ]
+}
